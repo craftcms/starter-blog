@@ -1,4 +1,4 @@
-dateModified: 1780504050
+dateModified: 1789770715
 email:
   fromEmail: support@craftcms.com
   fromName: 'Craft Blog'
@@ -28,7 +28,6 @@ meta:
     90dee5cc-23f1-40ac-ae14-3fa71bebc4dc: 'Craft Blog' # Craft Blog
     101a70a1-d200-4629-91e5-3425a0937c0e: Uploads # Uploads
     265d76a5-d5a9-4c82-bee4-2f8450aacd0a: 'Public Schema' # Public Schema
-    913a6b8c-fba7-4a5c-9615-496e1bec6467: Standard # Standard
     8518a799-a012-4a6c-aa89-6a347cc00c2e: Home # Home
     4593234a-cdd0-4c54-9931-4eb606b9e7f5: Home # Home
     a6ca7d80-fa7f-433b-b6ba-fd9f19791f82: Style # Style
@@ -40,19 +39,18 @@ meta:
     db95de40-4dec-44cc-9d17-bba2223c91cf: 'Image Alt' # Image Alt
     dbd1be32-5e0d-4483-92a5-cc47aba67dcc: About # About
     df3a27ff-e318-422f-8ff5-d626eda8ce54: 'Rich Text' # Rich Text
-    e00e1efa-bb86-4ee8-b669-4a726b8a5427: Simple # Simple
     e567b6ab-3855-452b-a337-4c119dac4d62: 'Body Content' # Body Content
     f3400d6f-0f33-4cef-9521-f8f6620399ec: 'Craft Blog' # Craft Blog
 plugins:
   ckeditor:
     edition: standard
     enabled: true
-    schemaVersion: 3.0.0.0
+    schemaVersion: 5.6.0.0
 system:
   edition: pro
   live: true
   name: 'Craft Blog'
-  schemaVersion: 5.10.0.0
+  schemaVersion: 5.11.0.2
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false

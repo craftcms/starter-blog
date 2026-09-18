@@ -4,8 +4,8 @@
   "type": "project",
   "license": "0BSD",
   "require": {
-    "craftcms/cms": "^5.0.0",
-    "craftcms/ckeditor": "^4.0.0",
+    "craftcms/ckeditor": "^5.7.0",
+    "craftcms/cms": "^5.11.3",
     "vlucas/phpdotenv": "^5.4.0"
   },
   "autoload": {
@@ -25,5 +25,12 @@
     "post-root-package-install": [
       "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
     ]
-  }
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://composer.craftcms.com",
+      "canonical": false
+    }
+  ]
 }

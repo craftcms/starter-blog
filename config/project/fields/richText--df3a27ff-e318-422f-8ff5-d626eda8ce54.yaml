@@ -6,15 +6,38 @@ searchable: true
 settings:
   availableTransforms: ''
   availableVolumes: '*'
-  ckeConfig: 913a6b8c-fba7-4a5c-9615-496e1bec6467 # Standard
-  createButtonLabel: null
+  css: null
+  cssFile: null
   defaultTransform: null
+  fullGraphqlData: false
+  headingLevels:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+  js: null
+  jsFile: null
+  options:
+    code:
+      indentSequence: '  '
   purifierConfig: null
   purifyHtml: true
   showUnpermittedFiles: false
   showUnpermittedVolumes: true
   showWordCount: false
   sourceEditingGroups: '*'
+  toolbar:
+    - heading
+    - '|'
+    - blockQuote
+    - codeBlock
+    - bold
+    - italic
+    - bulletedList
+    - numberedList
+    - link
   wordLimit: null
 translationKeyFormat: null
 translationMethod: none
