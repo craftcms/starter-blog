@@ -70,6 +70,7 @@ fieldLayouts:
 fs: uploads
 handle: uploads
 name: Uploads
+propagationMethod: custom
 sortOrder: 1
 subpath: ''
 titleTranslationKeyFormat: null
