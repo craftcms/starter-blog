@@ -1,4 +1,4 @@
-dateModified: 1793751929
+dateModified: 1796416529
 email:
   fromEmail: support@craftcms.com
   fromName: 'Craft Blog'
@@ -50,7 +50,7 @@ system:
   edition: pro
   live: true
   name: 'Craft Blog'
-  schemaVersion: 5.12.0.1
+  schemaVersion: 5.12.0.2
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false
